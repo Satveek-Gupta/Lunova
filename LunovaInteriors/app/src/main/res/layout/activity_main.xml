@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9FAFC"
+    tools:context=".ui.MainActivity">
+
+    <!-- Premium Background Accent -->
+    <View
+        android:id="@+id/vHeaderPlaceholder"
+        android:layout_width="match_parent"
+        android:layout_height="480dp"
+        android:background="#0A0A0C"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvHeaderTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lunova\nLuxe Interiors"
+        android:fontFamily="sans-serif-thin"
+        android:lineSpacingExtra="8dp"
+        android:textSize="44sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="72dp"
+        android:layout_marginStart="32dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Glassmorphic Inspired Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        app:cardCornerRadius="36dp"
+        app:cardElevation="24dp"
+        app:cardBackgroundColor="#FFFFFFFF"
+        app:strokeWidth="0dp"
+        app:layout_constraintTop_toBottomOf="@id/vHeaderPlaceholder"
+        app:layout_constraintBottom_toBottomOf="@id/vHeaderPlaceholder"
+        android:translationY="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="36dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ready for a change?"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="24sp"
+                android:textColor="#181818" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Step into the future. Discover AI-driven aesthetic layouts curated specifically for your favorite rooms."
+                android:fontFamily="sans-serif-light"
+                android:lineSpacingExtra="4dp"
+                android:textSize="15sp"
+                android:textColor="#666666"
+                android:layout_marginTop="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnStartDesign"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Start New Design"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-medium"
+                app:cornerRadius="32dp"
+                android:layout_marginTop="40dp"
+                android:backgroundTint="#0A0A0C"
+                android:textColor="#FFFFFF"/>
+
+            <TextView
+                android:id="@+id/tvManageSubscription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Manage Subscriptions"
+                android:gravity="center"
+                android:textColor="#888888"
+                android:textSize="14sp"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginTop="24dp"
+                android:background="?selectableItemBackground"
+                android:padding="8dp"/>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
